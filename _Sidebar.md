@@ -1,11 +1,11 @@
 # WSEI E-commerce Wiki
 
 ### Getting Started
-- [Home](Home.md)
-- [Setup](Setup.md)
-- [User Manual](User-manual.md)
+- [Home](Home)
+- [Setup](Setup)
+- [User Manual](User-manual)
 
 ---
 
 ### 👨‍💻 For Developers
-- [Project Architecture](For-Developers.md)
+- [Project Architecture](For-Developers)
