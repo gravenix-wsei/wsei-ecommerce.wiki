@@ -69,6 +69,7 @@ Available exceptions in `EcommerceApi/Exception/Http/`:
 - `NotFoundException` - 404
 - `InvalidCredentialsException` - 401
 - `UnauthorizedException` - 401
+- `CustomerAlreadyExistsException` - 409
 
 All extend `HttpException` and return JSON:
 ```json
@@ -234,5 +235,3 @@ class Defaults
 ```
 
 Used throughout the application for consistent date formatting in API responses and display.
-
-
