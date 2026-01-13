@@ -17,11 +17,14 @@ WSEI E-commerce is a **Symfony 7.4** based e-commerce platform featuring:
 ### 📦 [Setup](Setup.md)
 Getting started with the project - Docker environment, installation, and initial configuration.
 
-### 👨‍💻 [For Developers](For-Developers.md)
+### 👨‍💻 [For Developers](For-Developers)
 Architectural overview of controllers, entities, forms, framework components, repositories, and Twig extensions.
 
-### 👥 [User Manual](User-manual.md)
+### 👥 [User Manual](User-manual)
 Step-by-step guide for using the administration panel to manage products, categories, customers, orders, and administrator permissions.
+
+### 🧪 [Testing and Analysis](Testing-and-Analysis)
+Comprehensive guide to testing and static analysis tools - PHPUnit tests, E2E testing with Playwright, mutation testing with Infection, and code quality analysis with PHPMetrics.
 
 ## Technology Stack
 
@@ -38,9 +41,9 @@ Step-by-step guide for using the administration panel to manage products, catego
 
 ## Quick Links
 
-- [Makefile Commands Reference](Setup.md#makefile-commands)
-- [Controllers Architecture](For-Developers.md#controllers)
-- [EcommerceApi System](For-Developers.md#ecommerceapi-system)
-- [Framework Components](For-Developers.md#framework)
+- [Makefile Commands Reference](Setup#makefile-commands)
+- [Controllers Architecture](For-Developers#controllers)
+- [EcommerceApi System](For-Developers#ecommerceapi-system)
+- [Framework Components](For-Developers#framework)
 
 
